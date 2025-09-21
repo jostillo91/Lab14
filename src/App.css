@@ -1,0 +1,98 @@
+/* NAVBAR */
+
+.navBar {
+  width: 100vw;
+  margin-top: 0;
+  background-color: rgb(98, 107, 202);
+  color: white;
+  font-size: 24px;
+  padding: 5px;
+}
+
+.navBar ul {
+  display: flex;
+  flex-direction: row;
+  justify-content: right;
+}
+
+.navBar ul li {
+  list-style: none;
+  margin-right: 1em;
+}
+
+.navBar ul li:hover {
+  color: rgba(0, 0, 0, 0.705);
+  text-decoration: underline;
+}
+
+.navBar ul li:active {
+  background-color: green;
+}
+
+/* WELCOME SECTION */
+
+.welcomeSection {
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  background-color: #eeeeee;
+  padding: 1em;
+}
+
+/* APPOINTMENTS SECTION */
+
+.appointmentsSection {
+  margin: 2em;
+  padding: 1em;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.appointmentsSection h2 {
+  text-align: center;
+  color: rgb(98, 107, 202);
+  margin-bottom: 1em;
+  font-size: 2em;
+}
+
+.appointmentsTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1em;
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.appointmentsTable thead {
+  background-color: rgb(98, 107, 202);
+  color: white;
+}
+
+.appointmentsTable th,
+.appointmentsTable td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.appointmentsTable th {
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.9em;
+}
+
+.appointmentsTable tbody tr:hover {
+  background-color: #f5f5f5;
+}
+
+.appointmentsTable tbody tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+.appointmentsTable tbody tr:nth-child(even):hover {
+  background-color: #f0f0f0;
+}
